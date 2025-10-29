@@ -1,0 +1,98 @@
+[
+    {
+      "httpRequest" : {
+        "method" : "GET",
+        "path" : "/api/v1/user_segment",
+        "queryStringParameters" : {
+          "user_id" : ["1"]
+      }
+    },
+      "httpResponse" : {
+        "body" : "{\"segment\": \"p1\"}",
+        "statusCode": 200
+      }
+    },
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/api/v1/user_segment",
+      "queryStringParameters" : {
+        "user_id" : ["2"]
+      }
+    },
+    "httpResponse" : {
+      "body" : "{\"segment\": \"p2\"}",
+      "statusCode": 200
+    }
+  },
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/api/v1/user_segment",
+      "queryStringParameters" : {
+        "user_id" : ["3"]
+      }
+    },
+    "httpResponse" : {
+      "body" : "{\"segment\": \"p3\"}",
+      "statusCode": 200
+    }
+  },
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/api/v1/user_segment",
+      "queryStringParameters" : {
+        "user_id" : ["4"]
+      }
+    },
+    "httpResponse" : {
+      "body" : "{\"Error_Message\": \"No User Found\"}",
+      "statusCode": 400
+    }
+  },
+    {
+      "httpRequest" : {
+        "method" : "POST",
+        "path" : "/api/v1/cart/apply_offer",
+        "body" : "{\"cart_value\": \"200\",\"user_id\": \"1\", \"restaurant_id\":\"1\"}"
+      },
+      "httpResponse" : {
+        "body" : "{\"cart_value\": \"190\"}",
+        "statusCode": 200
+      }
+    },
+  {
+    "httpRequest" : {
+      "method" : "POST",
+      "path" : "/api/v1/cart/apply_offer",
+      "body" : "{\"cart_value\": \"200\",\"user_id\": \"2\", \"restaurant_id\":\"1\"}"
+    },
+    "httpResponse" : {
+      "body" : "{\"cart_value\": \"180\"}",
+      "statusCode": 200
+    }
+  },
+  {
+    "httpRequest" : {
+      "method" : "POST",
+      "path" : "/api/v1/cart/apply_offer",
+      "body" : "{\"cart_value\": \"200\",\"user_id\": \"3\", \"restaurant_id\":\"1\"}"
+    },
+    "httpResponse" : {
+      "body" : "{\"cart_value\": \"200\"}",
+      "statusCode": 200
+    }
+  },
+  {
+    "httpRequest" : {
+      "method" : "POST",
+      "path" : "/api/v1/cart/apply_offer",
+      "body" : "{\"cart_value\": \"0\",\"user_id\": \"3\", \"restaurant_id\":\"1\"}"
+    },
+    "httpResponse" : {
+      "body" : "{\"Error_Message\": \"Provide Valid Amount\"}",
+      "statusCode": 400
+    }
+  }
+  ]
